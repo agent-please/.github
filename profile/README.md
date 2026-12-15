@@ -25,11 +25,11 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 
 See [agentp.lease/capabilities](https://agentp.lease/capabilities) for the current, precise scope.
 
-## Build with us
+## Explore the source
 
-The product, backend, native clients, and brand system live in [agent-please/agent-please](https://github.com/agent-please/agent-please). Tool versions and validation workflows are declared with `mise`; read the repository README and `AGENTS.md` before contributing.
+The product, backend, native clients, and brand system live in [agent-please/agent-please](https://github.com/agent-please/agent-please). The source is public under MIT for transparency and learning. Agent Please is designed, built, and maintained by a single developer; it is not a community-developed project or an invitation to contribute.
 
-For bugs, feature requests, or general feedback, [open an issue](https://github.com/agent-please/agent-please/issues) or use the feedback tool in a live conversation. Do not include sensitive information: feedback issues are public.
+For bugs, feature requests, or general feedback, use the feedback tool in a live conversation. It creates a public GitHub issue after you review the details; do not include sensitive information.
 
 ---
 
