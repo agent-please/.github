@@ -1,0 +1,36 @@
+![Agent Please — Ask kindly. Get things done.](https://raw.githubusercontent.com/agent-please/agent-please/main/brand/logo/agent-please-social-preview.png)
+
+# Agent Please
+
+**Your personal agent, on your side.**
+
+Agent Please is a private, cross-platform personal agent for live conversation, shared visual context, and everyday help. Speak naturally with Agent P, show it what you are seeing, and keep control of what happens next — without an advertising feed or a reusable password.
+
+[**Open Agent Please**](https://agentp.lease) · [Capabilities](https://agentp.lease/capabilities) · [Source](https://github.com/agent-please/agent-please) · [Support](https://agentp.lease/support)
+
+## Available now
+
+- **Passkeys and device linking** across web, iOS, and Android — no reusable password.
+- **Full-duplex live voice** with live transcripts, mute/end controls, and provider fallback across Vertex AI Gemini Live, Amazon Nova Sonic, and Azure GPT Live.
+- **Local conversation history** with continuation context and deletion on the device that held the conversation.
+- **Voice feedback** for bug reports, feature requests, and general feedback, reviewed by the user before becoming a public GitHub issue.
+- **Account control** including account-name editing and complete account deletion.
+- **Recommended native updates** on iOS and Android.
+
+## In development
+
+- **Visual context:** user-started camera and screen sharing, in preview.
+- **Direct desktop control:** a phone-controlled desktop agent over encrypted WebRTC, with the Durable Object limited to identity, enrollment, and signaling.
+- **Native desktop companions:** macOS, Windows, and Linux apps alongside the web, iOS, and Android clients.
+
+See [agentp.lease/capabilities](https://agentp.lease/capabilities) for the current, precise scope.
+
+## Build with us
+
+The product, backend, native clients, and brand system live in [agent-please/agent-please](https://github.com/agent-please/agent-please). Tool versions and validation workflows are declared with `mise`; read the repository README and `AGENTS.md` before contributing.
+
+For bugs, feature requests, or general feedback, [open an issue](https://github.com/agent-please/agent-please/issues) or use the feedback tool in a live conversation. Do not include sensitive information: feedback issues are public.
+
+---
+
+[Privacy](https://agentp.lease/privacy) · [Terms](https://agentp.lease/terms) · [Support](https://agentp.lease/support) · [Delete your account](https://agentp.lease/account-deletion)
