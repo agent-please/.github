@@ -19,6 +19,7 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 
 ## In development
 
+- **Prepaid credits:** native App Store and Google Play credit packs with server-side purchase verification, flat cloud-session charges, and read-only web billing history.
 - **Visual context:** user-started camera and screen sharing, in preview.
 - **Direct desktop control:** a phone-controlled desktop agent over encrypted WebRTC, with the Durable Object limited to identity, enrollment, and signaling.
 - **Native desktop companions:** macOS, Windows, and Linux apps alongside the web, iOS, and Android clients.
