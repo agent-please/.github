@@ -27,10 +27,6 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 
 See [agentp.lease/capabilities](https://agentp.lease/capabilities) for the current, precise scope.
 
-## Provider retention policy
-
-Our policy is to use only zero-data-retention API configurations. Migration is still in progress for some credit-funded provider usage, including Google Cloud Vertex AI; current sessions on those paths are not represented as zero-retention. We will keep the [privacy policy](https://agentp.lease/privacy) and store declarations aligned as each provider path is verified.
-
 ## Explore the source
 
 The product, backend, native clients, and brand system live in [agent-please/agent-please](https://github.com/agent-please/agent-please). The source is public under MIT for transparency and learning. Agent Please is designed, built, and maintained by a single developer; it is not a community-developed project or an invitation to contribute.
