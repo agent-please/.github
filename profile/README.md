@@ -11,6 +11,7 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 ## Available now
 
 - **Passkeys and device linking** across web, iOS, and Android — no reusable password.
+- **No third-party product or marketing analytics** — no advertising SDKs, behavioral profiles, or analytics trackers logging user activity.
 - **Full-duplex live voice** with live transcripts, mute/end controls, and provider fallback across Vertex AI Gemini Live, Amazon Nova Sonic, and Azure GPT Live.
 - **Local conversation history** with continuation context and deletion on the device that held the conversation.
 - **Voice feedback** for bug reports, feature requests, and general feedback, reviewed by the user before becoming a public GitHub issue.
@@ -25,6 +26,10 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 - **Native desktop companions:** macOS, Windows, and Linux apps alongside the web, iOS, and Android clients.
 
 See [agentp.lease/capabilities](https://agentp.lease/capabilities) for the current, precise scope.
+
+## Provider retention policy
+
+Our policy is to use only zero-data-retention API configurations. Migration is still in progress for some credit-funded provider usage, including Google Cloud Vertex AI; current sessions on those paths are not represented as zero-retention. We will keep the [privacy policy](https://agentp.lease/privacy) and store declarations aligned as each provider path is verified.
 
 ## Explore the source
 
