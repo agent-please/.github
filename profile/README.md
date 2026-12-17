@@ -21,7 +21,7 @@ Agent Please is a private, cross-platform personal agent for live conversation, 
 ## In development
 
 - **Prepaid credits:** native App Store and Google Play credit packs with server-side purchase verification, flat cloud-session charges, and read-only web billing history.
-- **Device-side web search:** in preview on iOS and Android, the live agent queries DuckDuckGo directly from the device and returns sourced results without a search proxy.
+- **Device-side web search:** in preview on iOS and Android, the live agent loads search engines in a real WebView on the device and returns sourced results without a search API key or cloud search proxy.
 - **Visual context:** user-started camera and screen sharing, in preview.
 - **Direct desktop control:** a phone-controlled desktop agent over encrypted WebRTC, with the Durable Object limited to identity, enrollment, and signaling.
 - **Native desktop companions:** macOS, Windows, and Linux apps alongside the web, iOS, and Android clients.
